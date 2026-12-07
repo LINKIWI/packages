@@ -88,3 +88,21 @@ Description: Display and control your Android device
 License: unknown
 Vendor: packages.kevinlin.info
 
+Package: scrcpy
+Architecture: amd64
+Version: 2026.12.06-19.56.22-67a2631a
+Priority: optional
+Section: default
+Maintainer: Kevin Lin <packages@kevinlin.info>
+Installed-Size: 34217
+Filename: ./deb/scrcpy_2026.12.06-19.56.22-67a2631a_amd64.deb
+Size: 13497260
+MD5sum: 40f059c5b7d21d4b2eaaa76f10612762
+SHA1: d7f6fac47119c298d04e852cd95e3ca478563812
+SHA256: cd69ed00b9681560bcfefb7ab1987b8bdeb629b431d932ca0f42d14449cd1c1d
+SHA512: 9c8637d9a9ed4df9c5efa3db1dc232fcbbd3c9ce4fcfca696de759a17dd96b80f0bc4aada4eafbfcc1c61cc4d5d01690ef81db7120c10af3b44f7950a1d88238
+Homepage: https://ci.internal.kevinlin.info/job/task--package/746/
+Description: Display and control your Android device
+License: unknown
+Vendor: packages.kevinlin.info
+

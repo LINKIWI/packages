@@ -502,3 +502,21 @@ Description: TLS tunnel command line client
 License: unknown
 Vendor: packages.kevinlin.info
 
+Package: t2
+Architecture: armhf
+Version: 2026.12.20-10.57.12-d0688a9d
+Priority: optional
+Section: default
+Maintainer: Kevin Lin <packages@kevinlin.info>
+Installed-Size: 7808
+Filename: ./deb/t2_2026.12.20-10.57.12-d0688a9d_armhf.deb
+Size: 3084350
+MD5sum: a251d77bda3864b208934e9b1627295a
+SHA1: 994299ea48390b1ab74a29b3cc2cddae0688eeef
+SHA256: c48c589297808136d0e54e2cb521dc031cc190ba37141fd44ca2d7798b70555f
+SHA512: 55d5fedb6ab6fbd8ed5c6d534f2365d7b4a280aa7ecc649be9de9bca3404029cd37d89ec8ee5d4c465916f4e934ef3447f9e54bace2a2fa314769dfa0e64850b
+Homepage: https://ci.internal.kevinlin.info/job/task--package/748/
+Description: TLS tunnel command line client
+License: unknown
+Vendor: packages.kevinlin.info
+

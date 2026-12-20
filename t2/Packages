@@ -485,6 +485,24 @@ License: unknown
 Vendor: packages.kevinlin.info
 
 Package: t2
+Architecture: aarch64
+Version: 2026.12.20-10.57.12-d0688a9d
+Priority: optional
+Section: default
+Maintainer: Kevin Lin <packages@kevinlin.info>
+Installed-Size: 7488
+Filename: ./deb/t2_2026.12.20-10.57.12-d0688a9d_aarch64.deb
+Size: 2893354
+MD5sum: 6ecec0316d81efc8282d937d2801912b
+SHA1: 46de410f401a8b657585b1fe8ca09dbcf9104c28
+SHA256: 08e5f4098f9147c216050a220cb1ae047f7792cb8c05bd18d2a8b6b5c7cc73b8
+SHA512: 5e50c037695a1c2b395a1c3d96ddef9b1765bbbe5703bf3c217ee185f5dc08553a42acc6aaff722d09325ef06d610a01b21264fb64f5a19e9180b17302e57132
+Homepage: https://ci.internal.kevinlin.info/job/task--package/749/
+Description: TLS tunnel command line client
+License: unknown
+Vendor: packages.kevinlin.info
+
+Package: t2
 Architecture: amd64
 Version: 2026.12.20-10.57.12-d0688a9d
 Priority: optional
